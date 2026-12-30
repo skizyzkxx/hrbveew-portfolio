@@ -1,8 +1,9 @@
 import type { Category, Project } from '../types';
 export const categories: Category[] = ['Todos', 'Discord', 'Web'];
-// Projetos publicados no GitHub informado pelo usuário e o próprio portfólio.
+// Projetos do portfólio.
 // As capas são ilustrações, não capturas das aplicações.
 export const projects: Project[] = [
+  { id:'tempest', name:'Tempest Store', description:'Loja de jogos, Robux e passes com busca por produto, favoritos e um carrinho compartilhado entre as vitrines.', category:'Web', technologies:['JavaScript','Firebase','CSS'], thumbnail:'/images/tempest.jpg', placeholder:false, demo:'https://tempeststore.com.br/' },
   { id:'ticket', name:'Discord Ticket Bot', description:'Bot de suporte com tickets privados, controle de acesso e comandos para criar e encerrar atendimentos.', category:'Discord', technologies:['Python','discord.py'], thumbnail:'/images/discord.svg', placeholder:false, github:'https://github.com/skizyzkxx/Bot-ticket' },
   { id:'lumi', name:'Lumi AI', description:'Projeto de assistente com modos de conversa e criação de código. Atualmente desligada; o código continua disponível no GitHub.', category:'Web', technologies:['JavaScript','Node.js','HTML'], thumbnail:'/images/lumi-cover.jpg', status:'Atualmente desligada', placeholder:false, github:'https://github.com/skizyzkxx/Lumi-AI' },
   { id:'moderation', name:'Discord Mod Bot', description:'Advertências persistentes e timeout, com verificação de permissões e hierarquia dos cargos.', category:'Discord', technologies:['Python','SQLite','discord.py'], thumbnail:'/images/moderation.svg', placeholder:false, github:'https://github.com/skizyzkxx/bot-de-modera-o' },
